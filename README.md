@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/img/logo.png" width="96" alt="DataSquad Decide">
+<img src="docs/img/banner.jpg" width="100%" alt="DataSquad Decide">
 
 # DataSquad Decide
 
@@ -16,7 +16,8 @@ Reglas, modelos y decisiones en un mismo flujo visual — cada resultado sale co
 [**Sitio web**](https://datasquad.pages.dev/decide/) ·
 [**Descargar**](https://datasquad.pages.dev/suite/) ·
 [**Ver la presentación**](https://datasquad.pages.dev/decide/) ·
-[**Contacto**](mailto:datasquadoficial@gmail.com)
+[**Contacto**](mailto:datasquadoficial@gmail.com) ·
+[**English**](README.en.md)
 
 </div>
 
